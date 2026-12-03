@@ -1,0 +1,23 @@
+2c714d4 (kayk 2026-12-03 11:17:08 -0400 1) Prazo de entrega: 3 dias úteis para Manaus e 7 dias úteis para as demais cidades
+
+O commit 2c714d4, "merge: integra feature de entrega na main", escreveu a linha atual de entrega.txt.
+ src/__init__.py     |  0
+ src/frete.py        |  8 ++++++++
+ testes.txt          |  8 ++++++++
+ tests/__init__.py   |  0
+ tests/test_frete.py | 22 ++++++++++++++++++++++
+ 5 files changed, 38 insertions(+)
+
+Entre as versões v1.0.0 e v1.1.0, foram alterados 5 arquivos: src/__init__.py, src/frete.py, testes.txt, tests/__init__.py e tests/test_frete.py. As mudanças adicionaram a funcionalidade de cálculo de frete e seus testes automatizados.
+tag v1.0.0
+Tagger: kayk <kayk.262879@fpftech.edu.br>
+Date:   Thu Dec 3 11:17:42 2026 -0400
+
+Primeira versão estável
+
+commit 2c714d44bddaa807a4b0514b2b421b5c0b5ff53f
+Merge: b76f7d7 ba1a49c
+Author: kayk <kayk.262879@fpftech.edu.br>
+Date:   Thu Dec 3 11:17:08 2026 -0400
+
+    merge: integra feature de entrega na main
